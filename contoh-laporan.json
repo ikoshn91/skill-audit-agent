@@ -1,0 +1,7 @@
+{
+  "target": "/home/hatch/workspace/custom-skills/binance-agentic-wallet",
+  "files_scanned": 25,
+  "score": 100,
+  "verdict": "GO",
+  "findings": []
+}
